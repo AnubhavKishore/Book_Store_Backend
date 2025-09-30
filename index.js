@@ -9,7 +9,8 @@ require('dotenv').config()
 // middleware
 app.use(express.json());
 app.use(cors({
-  origin: "*"
+  origin: process.env.CLIENT_URL,
+  credentials: true,
 }))
 
 // routes
